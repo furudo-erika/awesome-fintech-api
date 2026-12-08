@@ -137,6 +137,7 @@ Go beyond just accepting payments. These APIs allow you to create your own virtu
   * **[Fidel API](https://fidelapi.com/)**: Provides real-time payment data by securely linking to the Visa, Mastercard, and Amex networks.
   * **[Marqeta](https://www.marqeta.com/)**: A modern card issuing platform that allows businesses to create highly customized, just-in-time funded payment cards.
   * **[Lithic](https://www.lithic.com/)**: API for creating payment cards programmatically, focused on speed, developer control, and simple issuance.
+  * **[IMBA Wallet Agent API](https://api-docs.imbawallet.com/agent)**: Ed25519-signed spend-only REST API (OpenAPI 3.0.3) and MIT-licensed MCP servers for programmatically issuing prepaid virtual Visa/Mastercard cards (Apple Pay & Google Pay, 3-D Secure), 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
 
 ### Investing & Brokerage
 
