@@ -146,6 +146,7 @@ These "Brokerage-as-a-Service" APIs handle the regulatory and technical complexi
   * **[DriveWealth](https://www.drivewealth.com/)**: An API-driven brokerage platform that enables partners to offer real-time fractional share trading to a global audience.
   * **[Finchat](https://finchat.io/)**: Provides access to deep financial data on public companies through an AI-powered chatbot and API.
   * **[Snaptrade](https://snaptrade.com/)**: An API to connect any brokerage account to any application, enabling trading, data aggregation, and portfolio analysis.
+  * **[AI K-Stock Data](https://aikstockdata.com/en)**: A free, keyless API and hosted remote MCP server for Korean listed companies (KOSPI, KOSDAQ, KONEX): T+1 settled closing prices, DART filings with receipt times, and quarterly and provisional earnings. No sign-up or API key; JSON/CSV downloads plus a Streamable HTTP MCP endpoint at https://mcp.aikstockdata.com/mcp.
 
 ### Other & Niche
 
